@@ -2,8 +2,9 @@
 
 ## Example result:
 
+----
 LAST ONE STANDING
-------------------------------
+
 Uòpin	has fought like a hero in round 23.	Uòpin	has won 9 times in 11 rounds against 1 opponent: [Imym[-3+0x1]]
 
 5 fighters lost 71 in blood
